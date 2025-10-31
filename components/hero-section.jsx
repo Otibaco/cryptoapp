@@ -62,7 +62,7 @@ export function HeroSection() {
 
             {/* Wallet Connect */}
             <div className="w-full sm:w-auto flex justify-center sm:justify-start">
-              <CustomAppKitButton />
+              {/* <CustomAppKitButton /> */}
 
             </div>
 

@@ -15,7 +15,7 @@ import {
 
 // ✅ Your Reown project ID
 export const projectId =
-  process.env.NEXT_PUBLIC_PROJECT_ID || 'b56e18d47c72ab683b10814fe9495694'
+  process.env.NEXT_PUBLIC_PROJECT_ID
 
 if (!projectId) {
   throw new Error('Project ID is not defined')
